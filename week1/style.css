@@ -1,0 +1,343 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f7fa;
+    color:#yellowgreen;
+    line-height:1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:20px 50px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+}
+
+.logo h1{
+    font-size:24px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav ul{
+    list-style:none;
+
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:yellow;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+
+    padding:60px 50px;
+    background:greenyellow;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:45px;
+    color:#0f172a;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:black;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:12px;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+main{
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:30px;
+
+    padding:40px;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.main-content section{
+    background:white;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:10px;
+}
+
+.main-content h2{
+    margin-bottom:20px;
+    color:palevioletred;
+}
+
+/* =========================
+   COURSE CARD
+========================= */
+
+.course-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.course-card h3{
+    margin:15px 0;
+}
+
+.course-card p{
+    margin-bottom:15px;
+}
+
+.course-card a{
+    color:#2563eb;
+    font-weight:bold;
+}
+
+/* =========================
+   RESOURCE GRID
+========================= */
+
+.resources-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#eef5ff;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.card h2{
+    font-size:18px;
+}
+
+/* =========================
+   FIGURE
+========================= */
+
+figure{
+    text-align:center;
+}
+
+figure img{
+    width:100%;
+    border-radius:10px;
+}
+
+figcaption{
+    margin-top:10px;
+    font-style:italic;
+}
+
+/* =========================
+   VIDEO
+========================= */
+
+video{
+    width:100%;
+    border-radius:10px;
+}
+
+/* =========================
+   AUDIO
+========================= */
+
+audio{
+    width:100%;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+aside{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    height:fit-content;
+}
+
+aside h1,
+aside h2{
+    margin-bottom:15px;
+}
+
+aside ul{
+    margin-bottom:25px;
+    padding-left:20px;
+}
+
+aside li{
+    margin-bottom:10px;
+}
+
+aside a{
+    text-decoration:none;
+    color:#2563eb;
+}
+
+aside a:hover{
+    text-decoration:underline;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:992px){
+
+main{
+    grid-template-columns:1fr;
+}
+
+.resources-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+nav ul{
+    flex-direction:column;
+    align-items:center;
+}
+
+.resources-grid{
+    grid-template-columns:1fr;
+}
+
+.hero-text h1{
+    font-size:32px;
+}
+
+header{
+    padding:20px;
+}
+
+.hero{
+    padding:30px 20px;
+}
+
+main{
+    padding:20px;
+}
+
+}
